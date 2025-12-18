@@ -1,0 +1,18 @@
+[
+  {
+    "id": "LA-GRU-JFK-2026-03-15-RT",
+    "companhia": "LATAM",
+    "origem": "GRU",
+    "destino": "JFK",
+    "ida": "2026-03-15",
+    "volta": "2026-03-25",
+    "preco_original": 6500.0,
+    "preco_atual": 2600.0,
+    "desconto_percentual": 60.0,
+    "link_oficial": "https://www.latamairlines.com/br/pt",
+    "fonte": "Demo",
+    "verificado_em": "2025-12-18T08:40:00-03:00",
+    "valido_ate": "2025-12-20T23:59:00-03:00",
+    "ativo": true
+  }
+]
